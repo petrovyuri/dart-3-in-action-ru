@@ -42,3 +42,4 @@
 - **6.5 Изоляты**. [Чей счётчик изменился?](docs/m06/isolate-counter/)
 - **6.6 Цикл событий и микрозадачи**. [Какая строка следующая?](docs/m06/event-order/)
 - **8.1 Дженерики (обобщения) в Dart**. [Какой тип у конвейера?](docs/m08/conveyor-types/)
+- **8.2 Zones, runZoned и runZonedGuarded**. [Кто поймает ошибку?](docs/m08/office-error/)
