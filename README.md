@@ -46,3 +46,4 @@
 - **8.4 Использование пакетов, изучаем файл pubspec и pub.dev**. [Какую версию выберет pub?](docs/m08/pub-lock/)
 - **8.6 Внешние переменные окружения (--define)**. [Какое число получит программа?](docs/m08/define-values/)
 - **8.8 Свойство hashCode и == (equals)**. [Сколько героев в множестве?](docs/m08/hero-equality/)
+- **8.9 Расширения типов Extension types**. [Что вернёт MyString?](docs/m08/string-view/)
