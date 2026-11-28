@@ -44,3 +44,4 @@
 - **8.1 Дженерики (обобщения) в Dart**. [Какой тип у конвейера?](docs/m08/conveyor-types/)
 - **8.2 Zones, runZoned и runZonedGuarded**. [Кто поймает ошибку?](docs/m08/office-error/)
 - **8.4 Использование пакетов, изучаем файл pubspec и pub.dev**. [Какую версию выберет pub?](docs/m08/pub-lock/)
+- **8.6 Внешние переменные окружения (--define)**. [Какое число получит программа?](docs/m08/define-values/)
