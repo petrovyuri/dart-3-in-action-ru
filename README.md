@@ -47,3 +47,4 @@
 - **8.6 Внешние переменные окружения (--define)**. [Какое число получит программа?](docs/m08/define-values/)
 - **8.8 Свойство hashCode и == (equals)**. [Сколько героев в множестве?](docs/m08/hero-equality/)
 - **8.9 Расширения типов Extension types**. [Что вернёт MyString?](docs/m08/string-view/)
+- **8.10 Коллекции в Dart (dart:collection)**. [Кто первым пройдёт в зал?](docs/m08/cinema-queue/)
