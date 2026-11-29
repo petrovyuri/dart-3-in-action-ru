@@ -1,0 +1,14 @@
+name: swords_and_magic
+description: Учебная игра «Мечи и Магия». Противники и комнаты подземелья.
+version: 0.0.6+6
+
+environment:
+  sdk: ^3.14.0
+
+# Add regular dependencies here.
+dependencies:
+  path: ^1.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
