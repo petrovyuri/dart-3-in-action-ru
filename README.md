@@ -49,3 +49,4 @@
 - **8.9 Расширения типов Extension types**. [Что вернёт MyString?](docs/m08/string-view/)
 - **8.10 Коллекции в Dart (dart:collection)**. [Кто первым пройдёт в зал?](docs/m08/cinema-queue/)
 - **8.11 Работа с файлами в Dart**. [Что вернёт чтение файла?](docs/m08/file-reading/)
+- **8.12 Dart FFI (Foreign Function Interface)**. [Сколько байтов займут три числа?](docs/m08/ffi-size/)
