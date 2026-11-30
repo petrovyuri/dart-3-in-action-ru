@@ -1,0 +1,11 @@
+# https://dart.dev/tools/private-files
+# Created by `dart pub`
+.dart_tool/
+/playerEntityJson.json
+/records.json
+/.swords-*/
+/records.json.lock
+/swords_and_magic.log
+/super-save.json
+/super-records.json
+/super-records.json.lock
