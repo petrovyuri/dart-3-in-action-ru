@@ -1,0 +1,14 @@
+name: swords_and_magic
+description: Учебная игра «Мечи и Магия». Асинхронная загрузка похода и рекордов.
+version: 0.0.12+12
+
+environment:
+  sdk: ^3.14.0
+
+# Add regular dependencies here.
+dependencies:
+  path: ^1.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
